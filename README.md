@@ -21,18 +21,18 @@ A modern, responsive Ethiopian coffee shop website built with Next.js, featuring
 
 ## 📖 አማርኛ መግለጫ
 
-**ጀበና ቡና** የኢትዮጵያዊ ቡና ማሽከት ዌጠምና ዘመንዘብ የተሰራጀ ዌርባሽ ነው። ይህ ድርሽ የቡና ባህልቲያን ባለማር፣ የኢትዮጵያዊ ቡና ባህልቲያን እና የአማርኛ ቋንቋ ያሳያል።
+**ጀበና ቡና**
 
 ---
 
-## 🚀 Quick Start / ፍጥነታ
+## 🚀 Quick Start 
 
-### Prerequisites / የሚይፈልጉ ነገሮች
+### Prerequisites 
 
 - Node.js 18+ 
 - npm or yarn
 
-### Installation / ክዋታ
+### Installation 
 
 ```bash
 # Clone the repository
@@ -48,7 +48,7 @@ npm install
 yarn install
 ```
 
-### Running the Project / ፕሮጀክቱን ማስከታ
+### Running the Project 
 
 ```bash
 # Development server
@@ -60,7 +60,7 @@ yarn dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Build for Production / ለምርታም መገንባ
+### Build for Production 
 
 ```bash
 npm run build
@@ -71,13 +71,13 @@ npm start
 
 ## 🛠️ Technologies Used / የተጠቀሙ ቴክኖሎጂዎች
 
-### Frontend / ፊሮንትኤንድ
+### Frontend 
 - **Next.js 16.1.6** - React framework
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Styling
 - **Lucide React** - Icons
 
-### Features / ባህልቲያዎች
+### Features 
 - **Amharic Font Support** - Noto Sans Ethiopic
 - **Responsive Design** - Mobile-first approach
 - **Component Architecture** - Reusable UI components
@@ -86,7 +86,7 @@ npm start
 
 ---
 
-## 📁 Project Structure / የፕሮጀክቱ አንጋፍ
+## 📁 Project Structure 
 
 ```
 Jebena-Buna/
@@ -113,7 +113,7 @@ Jebena-Buna/
 
 ---
 
-## 🎨 Key Features / ዋናናማ ባህልቲያዎች
+## 🎨 Key Features 
 
 ### 🌍 Amharic Localization / የአማርኛ ቋንቋ
 - **Complete UI Translation** - All text in Amharic
@@ -121,7 +121,7 @@ Jebena-Buna/
 - **Cultural Authenticity** - Ethiopian coffee terminology
 - **Right-to-Left Support** - Proper text rendering
 
-### ☕ Coffee Theme / የቡና ገጠም
+### ☕ Coffee Theme
 - **Jebena Animation** - Traditional Ethiopian coffee pot
 - **Coffee Bean Effects** - Floating background elements
 - **Ethiopian Colors** - Cultural color palette
@@ -133,33 +133,11 @@ Jebena-Buna/
 - **Touch Friendly** - Mobile interactions
 - **Performance** - Fast loading times
 
-### 📝 Interactive Forms / ኢንተራክቲቭ ፎሞሞች
+### 📝 Interactive Forms 
 - **Order Form** - Coffee ordering with Amharic fields
 - **Contact Form** - Customer inquiries
 - **Form Validation** - Input validation
 - **Success Feedback** - Confirmation messages
-
----
-
-## 🌐 Deployment / ማስተላል
-
-### Vercel (Recommended) / ቬርሴል (የሚመከረው)
-
-1. Push to GitHub
-2. Connect repository to Vercel
-3. Automatic deployment
-
-```bash
-# Deploy to Vercel
-npm install -g vercel
-vercel
-```
-
-### Other Platforms / ሌለረ ፕላትፎርሞች
-- **Netlify**
-- **AWS Amplify**
-- **DigitalOcean**
-- **Heroku**
 
 ---
 
@@ -222,13 +200,13 @@ font-family: 'Noto Sans Ethiopic', sans-serif;
 
 ---
 
-## 📄 License / ፍቃው
+## 📄 License 
 
 This project is licensed under the MIT License.
 
 ---
 
-## 📞 Contact / እንደዚያ
+## 📞 Contact 
 
 - **GitHub:** [@Tsedii1275](https://github.com/Tsedii1275)
 - **Project:** [Jebena-Buna](https://github.com/Tsedii1275/Jebena-Buna)
@@ -236,20 +214,11 @@ This project is licensed under the MIT License.
 
 ---
 
-## 🙏 Acknowledgments / ምስጌነት
-
-- **Next.js Team** - Amazing framework
-- **Tailwind CSS** - Utility-first CSS
-- **Unsplash** - Beautiful coffee images
-- **Ethiopian Coffee Culture** - Inspiration
-
 ---
 
 ## ☕ About Ethiopian Coffee / ስለ የኢትዮጵያ ቡና
 
 Ethiopia is the birthplace of coffee, and the traditional Ethiopian coffee ceremony (Buna) is a cornerstone of our culture. This website celebrates that heritage by combining modern web technology with traditional Ethiopian coffee culture.
-
-ኢትዮጵያ የቡና ልደ-ቤት ናላማ፣ እና የኢትዮጵያዊ ቡና ሥርማዓ (ቡና) የኢትዮጵያ ባህልቲያን አስተማርና ነው። ይህ ድርሽ ድርሽ ዌጠምና ዘመንዘብ የተሰራጀ ዌርባሽ በዘመንዘብ የዌርባሽ ቴክኖሎጂ እና የኢትዮጵያዊ ቡና ባህልቲያን ያሳያል።
 
 ---
 
